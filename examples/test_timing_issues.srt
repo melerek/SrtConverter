@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:00,500
+Very short subtitle
+
+2
+00:00:00,500 --> 00:00:10,000
+Very long subtitle that stays on screen for a while
+
+3
+00:01:30,000 --> 00:01:32,000
+Subtitle after a long gap
+
+4
+00:01:32,000 --> 00:01:32,000
+Zero duration subtitle
+
+5
+00:01:32,001 --> 00:01:35,000
+Normal subtitle after zero duration
+
+6
+00:05:00,000 --> 00:05:03,000
+Subtitle at 5 minutes
+
+7
+00:59:58,000 --> 01:00:02,000
+Subtitle crossing hour mark
+
+8
+01:00:02,000 --> 01:00:05,000
+Subtitle in second hour
+
+9
+02:30:00,000 --> 02:30:03,000
+Subtitle at 2.5 hours
+
+10
+02:30:03,001 --> 02:30:06,000
+Subtitle with millisecond precision
+

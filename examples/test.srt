@@ -1,0 +1,42 @@
+1
+00:00:01,000 --> 00:00:04,000
+Hello, this is a test subtitle.
+
+2
+00:00:05,000 --> 00:00:08,000
+This line should appear in the output.
+
+3
+00:00:09,000 --> 00:00:12,000
+3rd line here with some text.
+
+4
+00:00:13,000 --> 00:00:16,000
+Multiple lines can be present
+in a single subtitle entry.
+
+5
+00:00:17,000 --> 00:00:20,000
+<i>This has HTML tags</i>
+
+6
+00:00:21,000 --> 00:00:24,000
+1234567890 starts with digit
+
+7
+00:00:25,000 --> 00:00:28,000
+Normal text without numbers
+
+8
+00:00:29,000 --> 00:00:32,000
+Another normal line
+
+9
+00:00:33,000 --> 00:00:36,000
+999 test line starting with number
+
+10
+00:00:37,000 --> 00:00:40,000
+Final subtitle line.
+
+

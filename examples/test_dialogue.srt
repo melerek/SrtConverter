@@ -1,0 +1,41 @@
+1
+00:00:01,000 --> 00:00:03,000
+JOHN: Good morning, Sarah.
+
+2
+00:00:03,500 --> 00:00:05,500
+SARAH: Morning! How are you?
+
+3
+00:00:06,000 --> 00:00:08,500
+JOHN: I'm doing great.
+What about you?
+
+4
+00:00:09,000 --> 00:00:11,000
+SARAH: Pretty good, thanks!
+
+5
+00:00:11,500 --> 00:00:14,000
+NARRATOR: Meanwhile, across town...
+
+6
+00:00:14,500 --> 00:00:16,500
+BOB: Did anyone see my keys?
+
+7
+00:00:17,000 --> 00:00:19,000
+ALICE: They're on the table.
+
+8
+00:00:19,500 --> 00:00:21,500
+BOB: Thanks, Alice!
+
+9
+00:00:22,000 --> 00:00:24,500
+NARRATOR (V.O.): And so the day began.
+
+10
+00:00:25,000 --> 00:00:27,000
+ALL: Happy birthday!
+
